@@ -1,0 +1,30 @@
+/* Emberline page shell: the canvas is the whole game, letterboxed on a
+   dusk-dark page so the instruments sit in a cockpit-dark frame. */
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: radial-gradient(120% 120% at 50% 30%, #2a2438 0%, #14101e 70%);
+  display: grid;
+  place-items: center;
+  font-family: system-ui, sans-serif;
+}
+
+#game {
+  display: block;
+  touch-action: none;
+  border-radius: 10px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 200, 130, 0.22);
+  cursor: crosshair;
+}
+
+/* Read aloud, never shown: the status line screen readers announce. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
